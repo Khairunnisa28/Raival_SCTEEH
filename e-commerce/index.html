@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        .product-card img {
+            object-fit: cover;
+            height: 300px;
+        }
+        .footer {
+            background-color: #f8f9fa;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Product</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Cart</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<div class="container my-5">
+    <h2 class="text-center mb-5">Fashion</h2>
+
+    <!-- DRESS -->
+    <section class="mb-5">
+        <h3 class="mb-3">Dress</h3>
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card product-card h-100">
+                    <img src="https://pngimg.com/uploads/dress/dress_PNG127.png" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h5>Dress Casual</h5>
+                        <p class="price">Rp 500.000</p>
+                        <a href="#" class="btn btn-primary w-100">Beli</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card product-card h-100">
+                    <img src="https://i.pinimg.com/originals/2c/22/21/2c22219e1e334efe9b5c1992263af5f4.jpg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h5>Bride Dress</h5>
+                        <p class="price">Rp 550.000</p>
+                        <a href="#" class="btn btn-primary w-100">Beli</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card product-card h-100">
+                    <img src="https://i.pinimg.com/originals/a1/c6/be/a1c6be9761ebb9a8a395f9acd39d8322.png" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h5>Prom Dress</h5>
+                        <p class="price">Rp 600.000</p>
+                        <a href="#" class="btn btn-primary w-100">Beli</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ATASAN -->
+    <section class="mb-5">
+        <h3 class="mb-3">Atasan</h3>
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card product-card h-100">
+                    <img src="data:image/jpeg;base64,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" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h5>Blouse Putih</h5>
+                        <p class="price">Rp 250.000</p>
+                        <a href="#" class="btn btn-primary w-100">Beli</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card product-card h-100">
+                    <img src="https://www.ofissio.com/wp-content/uploads/2021/03/2-kemeja-wanita-SN-NAVY-2.jpg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h5>Kemeja Wanita</h5>
+                        <p class="price">Rp 300.000</p>
+                        <a href="#" class="btn btn-primary w-100">Beli</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SEPATU -->
+    <section>
+        <h3 class="mb-3">Sepatu</h3>
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card product-card h-100">
+                    <img src="https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/MTA-24548421/viditi_-_4_warna_-_high_heels_queen_9_cm_by_viditi_full06_ioqx88qu.jpg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h5>High Heels</h5>
+                        <p class="price">Rp 400.000</p>
+                        <a href="#" class="btn btn-primary w-100">Beli</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card product-card h-100">
+                    <img src="https://www.happystore.id/_next/image?url=https%3A%2F%2Fcf.shopee.co.id%2Ffile%2Fid-11134201-7r98x-lrr12oi4w8ryd8&w=1200&q=75" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h5>Sneakers Wanita</h5>
+                        <p class="price">Rp 350.000</p>
+                        <a href="#" class="btn btn-primary w-100">Beli</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</div>
+<footer class="footer text-center">
+    <div class="container">
+        <p class="mb-0"> @2026 Raival</p>
+    </div>
+</footer>
+</body>
+</html>
